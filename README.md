@@ -1,4 +1,4 @@
-# Local LLM Hugging Face Pipeline (`Qwen2.5-1.5B-Instruct`)
+# Local LLM Toolkit:
 
 ## Description
 
