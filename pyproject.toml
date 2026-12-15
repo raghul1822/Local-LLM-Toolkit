@@ -1,0 +1,21 @@
+[project]
+name = "local-ai-model"
+version = "0.1.0"
+description = "Download, quantize, and run Qwen2.5 locally using Hugging Face Transformers"
+readme = "README.md"
+authors = [
+    { name = "raghul1822" }
+]
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "huggingface-hub>=0.26.0",
+    "transformers>=4.46.0",
+    "torch>=2.4.0",
+    "accelerate>=1.0.0",
+]
+
+[project.optional-dependencies]
+# Only needed for quantize.py (NVIDIA GPU required): uv sync --extra gpu
+gpu = [
+    "bitsandbytes>=0.44.0",
+]

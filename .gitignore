@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local Hugging Face model folders & weights (DO NOT PUSH TO GITHUB)
+downloaded_model/
+quantized_model/
+*.safetensors
+*.bin
+*.gguf
+
+# Secrets and OS junk
+.env
+.DS_Store
+Thumbs.db
+
+# Other model weight formats (match model.py ignore list)
+*.onnx
+*.msgpack
+*.h5
