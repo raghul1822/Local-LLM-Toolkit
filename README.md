@@ -1,7 +1,5 @@
 # Local LLM Toolkit:
 
-## Description
-
 This project shows how to run a small language model on your own computer. You download the model once from Hugging Face, then chat with it locally without an API key or any further internet connection.
 
 The project has three scripts:
